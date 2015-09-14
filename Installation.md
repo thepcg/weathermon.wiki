@@ -33,4 +33,11 @@ In Windows CMD or PowerShell
 
 ## Step 4 - Configure weathermon
 Edit server.js: Change the outputFolder variable to match your desired output folder
-Copy templates into the weathermon\templates folder
+
+`var outputPath = "C:\\Users\\Username\\Some Folder\\"`
+
+Edit the template files in weathermon\templates or create your own
+
+## Step 5 - Test weathermon
+
+From a command line in the weathermon folder, run node and pass it the server.js file. Within a few moments the output files should appear in their destination. 
