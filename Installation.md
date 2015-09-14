@@ -24,9 +24,11 @@ C:\Program Files (x86)> git clone https://github.com/thepcg/weathermon`
 In Linux / OSX / Windows Bash
 
 `user@computer:~$ cd weathermon
+
 user@computer:~/weathermon$ npm install`
 
 In Windows CMD or PowerShell
 
 `C:\Users\User> cd "C:\Program Files (x86)\weathermon"
+
 C:\Program Files (x86)\weathermon> npm install`
