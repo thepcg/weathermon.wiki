@@ -1,5 +1,3 @@
-# Installing Weathermon
-
 ## Step 1 - Software Prerequisites
 
 Weathermon is written in [Node.js](https://nodejs.org/en/). The latest version of Node.js should be installed prior to following these instructions. 
