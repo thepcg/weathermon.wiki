@@ -30,3 +30,7 @@ In Windows CMD or PowerShell
 `C:\Users\User> cd "C:\Program Files (x86)\weathermon"`
 
 `C:\Program Files (x86)\weathermon> npm install`
+
+## Step 4 - Configure weathermon
+Edit server.js: Change the outputFolder variable to match your desired output folder
+Copy templates into the weathermon\templates folder
