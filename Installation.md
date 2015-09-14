@@ -44,3 +44,7 @@ From a command line in the weathermon folder, run node and pass it the server.js
 
 `>node server.js`
 
+## Step 6 - Make a scheduled task
+
+If you'd like to automate this process, make a scheduled task (Windows) / cron job (Linux) and you're on way!
+
