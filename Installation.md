@@ -41,3 +41,6 @@ Edit the template files in weathermon\templates or create your own
 ## Step 5 - Test weathermon
 
 From a command line in the weathermon folder, run node and pass it the server.js file. Within a few moments the output files should appear in their destination. 
+
+`node server.js`
+
